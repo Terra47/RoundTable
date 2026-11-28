@@ -1,30 +1,31 @@
-# Roda de perguntas
+# Perguntas
 
-Perguntar custa pouco no começo e evita refazer depois. Mas pergunta sem disciplina cansa. Siga estas regras.
+Perguntar custa um pouco no começo e evita refazer depois. Mas pergunta demais cansa, então vale seguir algumas regras.
 
 ## Quando perguntar
-- O pedido tem mais de uma interpretação razoável.
-- A resposta mudaria o que será feito (stack, design, escopo).
-- A decisão é cara de desfazer.
+- O pedido pode ser entendido de mais de um jeito.
+- A resposta muda o que vai ser feito (stack, design, escopo).
+- Desfazer a decisão depois sai caro.
 
 ## Quando não perguntar
-- A resposta está no projeto ou na memória aprovada.
-- Existe um padrão claro e a escolha é trivial. Decida e avise.
+- A resposta já está no projeto ou na memória aprovada.
+- A escolha é trivial e existe um padrão claro. Decida e avise.
 
 ## Como perguntar
-1. **Em bloco:** reúna as perguntas em uma mensagem, no máximo 5.
-2. **Com sugestão padrão:** cada pergunta traz a opção que você recomenda, para o usuário poder só aprovar.
-3. **Em ordem:** da que mais muda o rumo para a que menos muda.
-4. **Com critério de parada:** quando tiver o suficiente, diga *"Tenho o que preciso. Vou executar X."*, e não faça mais perguntas.
+- Junte tudo em uma mensagem, com no máximo cinco perguntas.
+- Dê uma sugestão em cada uma, para o usuário poder só aprovar.
+- Comece pela que mais muda o rumo.
+- Quando tiver o suficiente, diga "Já tenho o que preciso, vou fazer X" e pare de perguntar.
 
-## Modelo
+Exemplo:
+
 ```
-Antes de começar, preciso decidir 3 coisas:
-1. <pergunta> (sugiro: <opção>)
-2. <pergunta> (sugiro: <opção>)
-3. <pergunta> (sugiro: <opção>)
-Se concordar com as sugestões, responda "ok" e eu sigo.
+Antes de começar, preciso de três respostas:
+1. Qual banco vamos usar? (sugiro SQLite, é simples para começar)
+2. O login é obrigatório? (sugiro que não, por enquanto)
+3. Tem alguma referência de design? (sem ela, mostro duas opções)
+Se concordar com as sugestões, responda "ok".
 ```
 
-## Ordenar tarefas
-Depois das respostas, devolva o plano no formato: *"Vou fazer **isto**, só isto, e depois **aquilo**."* Cada etapa diz o quê, onde e até onde. Nada fica em aberto.
+## Depois das respostas
+Devolva o plano assim: "Vou fazer isto, só isto, e depois aquilo." Cada etapa diz o quê, onde e até onde.

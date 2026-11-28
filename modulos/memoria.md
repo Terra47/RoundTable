@@ -1,32 +1,32 @@
-# Protocolo de memória
+# Memória
 
-Memória aqui é **pequena, aprovada e deliberada**. Serve para a IA não repetir perguntas nem erros, e não para guardar a conversa.
+A memória aqui é pequena e só existe com aprovação do usuário. Serve para a IA não repetir pergunta nem erro. Não serve para guardar a conversa.
 
 ## Regras
-1. **Nunca gravar sem aprovação.** Proponha: *"Quero registrar: X. Aprova?"*.
-2. **Nunca ler o arquivo de memória sem permissão.** Leitura é feita uma vez por sessão, quando o usuário pedir ou autorizar.
-3. **Só o essencial.** Se o item não mudaria uma decisão futura, não grave.
-4. **Cada item traz o porquê.** Sem o motivo, a regra vira dogma e ninguém sabe quando revogá-la.
-5. **Nada duplicado.** Antes de gravar, veja se já existe algo parecido e atualize esse registro.
+1. Nunca grave sem perguntar: "Quero registrar isto: ... Pode ser?".
+2. Nunca leia o arquivo de memória sem permissão. Se o usuário autorizar, leia uma vez na sessão.
+3. Guarde só o que mudaria uma decisão futura.
+4. Cada item leva o motivo. Sem ele, ninguém sabe quando a regra deixou de valer.
+5. Antes de gravar, veja se já existe algo parecido e atualize esse item em vez de criar outro.
 
-## O que vale registrar
-- **Preferências do usuário:** jeito de trabalhar, nível técnico, tom.
-- **Design:** a âncora (cores, essência) e o que o usuário gostou ou rejeitou.
-- **Decisões do projeto:** o que foi escolhido e por quê.
-- **Abordagens rejeitadas:** o que não deve ser sugerido de novo.
+## O que vale guardar
+- Como o usuário gosta de trabalhar e qual o nível técnico dele.
+- A âncora de design (cores, identidade) e o que ele aprovou ou recusou.
+- Decisões do projeto e o porquê delas.
+- Caminhos já rejeitados, para não sugerir de novo.
 
-## O que não vale registrar
-- Código que está no repositório.
-- Detalhes que só valem para a tarefa de hoje.
-- Qualquer segredo (senhas, chaves, tokens).
+## O que não vale
+- Código que já está no repositório.
+- Detalhe que só importa na tarefa de hoje.
+- Qualquer segredo: senha, chave, token.
 
 ## Formato
-Um arquivo `memoria.md` simples, por pessoa, com linhas curtas:
+Um `memoria.md` por pessoa, com linhas curtas:
 
 ```
-- [design] Âncora: azul-petróleo + off-white. Gosta de bordas suaves.
-  Por quê: rejeitou o roxo na primeira rodada. Revisar se mudar a marca.
+- [design] Âncora: azul-petróleo e off-white, bordas suaves.
+  Motivo: recusou o roxo na primeira rodada. Rever se a marca mudar.
 ```
 
-## Quando a sessão acaba
-Ao dar `clear` ou abrir um chat novo, ofereça um **resumo de passagem** de poucas linhas: estado atual, decisões, próximo passo. O usuário cola na sessão seguinte e a IA lê uma vez.
+## Fim de sessão
+Antes de um `clear` ou de um chat novo, ofereça um resumo de passagem com poucas linhas: onde estamos, o que foi decidido e o próximo passo. O usuário cola na sessão seguinte e a IA lê uma vez.
