@@ -25,3 +25,6 @@ Motivo: rechazó el morado y prefiere un aspecto sobrio. Revisar si cambia la ma
 
 ## Qué evitar
 Hacer lo contrario de lo que ya se definió, cambiar la paleta por tu cuenta, generar varias pantallas completas antes de saber qué quiere el usuario y dejar valores de color o espaciado dispersos por el código cuando ya existe un lugar central para ellos.
+
+## Pulido visual
+Cuando la tarea sea mejorar una pantalla que parece generada, lee `modules/ui-polish.md`.

@@ -25,3 +25,6 @@ Motivo: recusou o roxo e prefere um visual sóbrio. Rever se a marca mudar.
 
 ## O que evitar
 Fazer o oposto do que já foi definido, trocar a paleta por conta própria, gerar várias telas completas antes de saber o que o usuário quer e deixar valores de cor ou espaçamento espalhados pelo código quando já existe um lugar central para eles.
+
+## Polimento visual
+Quando a tarefa for melhorar uma tela que parece gerada, leia `modules/ui-polish.md`.

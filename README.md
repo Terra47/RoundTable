@@ -49,6 +49,7 @@ en/
     handoff.md          summary for the next session
     memory.md           small memory, saved with approval
     anti-patterns.md    common vibecoding mistakes
+    ui-polish.md        visual polish and the unslop integration
 pt-br/                  the same content in Portuguese
 es/                     the same content in Spanish
 benchmark/              measurement protocol, results and a cost model
@@ -66,12 +67,18 @@ Five runs on a small task with a strong model are only a starting point. For tha
 
 `benchmark/cost_model.py` is a rough model of a session with caching. An earlier version of it predicted that RoundTable would add 3% to 9%, and it underestimated the effect because it assumed a context prefix of 15,000 tokens while my real one was around 86,000. It now uses a larger prefix and still does not include the extra turns from verification, so use it for your own what-if numbers.
 
+## Integration with unslop
+[unslop](https://github.com/heydamir/unslop) is a skill by Damir Sokolovsky that turns AI-looking interfaces into designed ones. It is licensed under CC BY 4.0 and was the inspiration for `modules/ui-polish.md`, which I wrote independently and which does not copy its text.
+
+The two fit together. RoundTable sets the process and the design anchor, and when the task is visual polish, the module tells the AI to offer unslop if it is installed and to ask you before running it. That is the whole integration, and I have not tested it in a real session yet, so it does not guarantee that visual problems disappear. For the full treatment of AI-looking interfaces, use unslop itself.
+
 ## Roadmap
 - [x] Stage 0, discovery
 - [x] Stage 1, v0 with the core and the basic modules
 - [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
 - [x] Stage 3, first benchmark results and adjustments
 - [x] Stage 4, Spanish (reviewed)
+- [x] Stage 5, integration with unslop (not tested in a real session)
 - [ ] Multi-session test of memory and handoff, not run yet
 - [ ] More languages, by contributions
 

@@ -51,6 +51,7 @@ es/
     handoff.md          resumen para la próxima sesión
     memory.md           memoria pequeña, guardada con aprobación
     anti-patterns.md    errores comunes de vibecoding
+    ui-polish.md        pulido visual e integración con unslop
 en/                     el mismo contenido en inglés
 pt-br/                  el mismo contenido en portugués
 benchmark/              protocolo de medición, resultados y un modelo de costo
@@ -68,12 +69,18 @@ Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto 
 
 `benchmark/cost_model.py` es un modelo aproximado de una sesión con caché. Una versión anterior preveía que RoundTable añadiría entre un 3% y un 9%, y subestimó el efecto porque suponía un prefijo de contexto de 15.000 tokens, cuando el mío real rondaba los 86.000. Ahora usa un prefijo mayor y todavía no incluye los turnos extra de la verificación, así que úsalo para tus propios números hipotéticos.
 
+## Integración con unslop
+[unslop](https://github.com/heydamir/unslop) es una skill de Damir Sokolovsky que convierte interfaces con aspecto de generadas por IA en interfaces con diseño de verdad. Usa la licencia CC BY 4.0 y fue la inspiración de `modules/ui-polish.md`, que escribí de forma independiente y que no copia su texto.
+
+Los dos se complementan. RoundTable se ocupa del proceso y del ancla de diseño, y cuando la tarea es pulir una pantalla, el módulo indica a la IA que ofrezca unslop, si está instalado, y que te pregunte antes de ejecutarlo. Esa es toda la integración, y todavía no la he probado en una sesión real, así que no garantiza que los problemas visuales desaparezcan. Para el tratamiento completo de interfaces con aspecto de IA, usa el propio unslop.
+
 ## Hoja de ruta
 - [x] Etapa 0, descubrimiento
 - [x] Etapa 1, v0 con el núcleo y los módulos básicos
 - [x] Etapa 2, v1 con diseño, traspaso, adaptadores por herramienta, protocolo de medición e inglés
 - [x] Etapa 3, primeros resultados de medición y ajustes
 - [x] Etapa 4, español (revisado)
+- [x] Etapa 5, integración con unslop (no probada en una sesión real)
 - [ ] Prueba de varias sesiones (memoria y traspaso), aún no realizada
 - [ ] Más idiomas, mediante contribuciones
 

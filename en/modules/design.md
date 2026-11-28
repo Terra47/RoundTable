@@ -25,3 +25,6 @@ Reason: rejected purple and prefers a sober look. Revisit if the brand changes.
 
 ## What to avoid
 Doing the opposite of what was already defined, swapping the palette on your own, generating several full screens before knowing what the user wants, and leaving color or spacing values scattered through the code when a central place for them already exists.
+
+## Visual polish
+When the task is to improve a screen that looks generated, read `modules/ui-polish.md`.

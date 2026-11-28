@@ -51,6 +51,7 @@ pt-br/
     handoff.md          resumo para a próxima sessão
     memory.md           memória pequena, gravada com aprovação
     anti-patterns.md    erros comuns de vibecoding
+    ui-polish.md        polimento visual e integração com o unslop
 benchmark/              protocolo de medição, resultados e modelo de custo
 ```
 
@@ -66,12 +67,18 @@ Cinco rodadas em uma tarefa pequena com um modelo forte servem só como ponto de
 
 O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache. Uma versão anterior dele previa que o RoundTable acrescentaria de 3% a 9%, e ele subestimou o efeito porque supunha um prefixo de contexto de 15.000 tokens, enquanto o meu real ficou em torno de 86.000. Agora ele usa um prefixo maior e ainda não inclui os turnos extras da verificação, então use-o para simular os seus próprios números.
 
+## Integração com o unslop
+O [unslop](https://github.com/heydamir/unslop) é uma skill de Damir Sokolovsky que transforma interfaces com cara de geradas por IA em interfaces com design de verdade. Ele usa a licença CC BY 4.0 e foi a inspiração para o `modules/ui-polish.md`, que eu escrevi de forma independente e que não copia o texto dele.
+
+Os dois se completam. O RoundTable cuida do processo e da âncora de design, e quando a tarefa é polir uma tela, o módulo manda a IA oferecer o unslop, se ele estiver instalado, e perguntar a você antes de rodá-lo. Essa é toda a integração, e eu ainda não a testei em uma sessão real, então ela não garante que os problemas visuais desapareçam. Para o tratamento completo de interfaces com cara de IA, use o próprio unslop.
+
 ## Roteiro
 - [x] Etapa 0, descoberta
 - [x] Etapa 1, v0 com o núcleo e os módulos básicos
 - [x] Etapa 2, v1 com design, resumo de passagem, adaptadores por ferramenta, protocolo de medição e inglês
 - [x] Etapa 3, primeiros resultados da medição e ajustes
 - [x] Etapa 4, espanhol (revisado)
+- [x] Etapa 5, integração com o unslop (não testada em sessão real)
 - [ ] Teste de várias sessões (memória e traspasso), ainda não realizado
 - [ ] Mais idiomas, por contribuições
 
