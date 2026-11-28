@@ -12,6 +12,22 @@ Cada vez que a IA relê o contexto, aquele trecho volta a ser cobrado em tokens.
 Uma IA segue bem o que está escrito com clareza, e o RoundTable reúne esse texto.
 
 ## Uso
+### Instalação rápida
+Baixe ou clone este repositório e rode o instalador no seu projeto. Com as opções padrão, ele copia o núcleo e os módulos para `roundtable/` e cria o `CLAUDE.md`, ou acrescenta duas linhas ao seu, se ele já existir. Depois é só abrir o Claude Code no projeto e trabalhar como de costume, porque a IA lê o núcleo sozinha.
+
+Windows (PowerShell):
+```powershell
+.\install.ps1 -Lang pt-br -Target C:\caminho\do\seu\projeto
+```
+
+macOS e Linux:
+```bash
+./install.sh --lang pt-br --target ~/caminho/do/seu/projeto
+```
+
+Acrescente `-Tools all` (ou `--tools all`) para criar também o `AGENTS.md` do Codex e a regra do Cursor. Acrescente `-DryRun` (ou `--dry-run`) para ver o que aconteceria sem gravar nada. Nada é sobrescrito sem `-Force` (ou `--force`), e os scripts não usam rede nem apagam arquivos. Eles são curtos, então leia antes de rodar. O script do PowerShell foi testado no Windows, e o de shell foi testado no Git Bash do Windows, mas não em um macOS ou Linux de verdade. Em uma sessão real do Claude Code numa pasta recém-instalada, a IA leu o núcleo sozinha.
+
+### À mão
 Copie a pasta do seu idioma (`pt-br/`) para a raiz do projeto e renomeie para `roundtable/`. Em cada sessão nova, ou depois de um `clear`, envie esta mensagem.
 
 > Leia apenas uma vez o arquivo roundtable/CORE.md. Depois vamos começar a tarefa: (descreva a tarefa).
@@ -40,6 +56,7 @@ README.pt-BR.md         visão geral e uso
 README.md               o mesmo em inglês
 README.es.md            o mesmo em espanhol
 CONTRIBUTING.md         como adicionar uma tradução (em inglês)
+install.ps1, install.sh instaladores para Windows, macOS e Linux
 LICENSE                 CC BY-NC 4.0
 en/                     o mesmo conteúdo em inglês
 es/                     o mesmo conteúdo em espanhol

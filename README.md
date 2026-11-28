@@ -12,6 +12,22 @@ Every time the AI rereads the context, that stretch is billed in tokens again. I
 An AI follows well what is written clearly, and RoundTable gathers that text.
 
 ## Usage
+### Quick install
+Download or clone this repository and run the installer for your project. With the default options it copies the core and the modules to `roundtable/` and creates `CLAUDE.md`, or adds two lines to yours if it already exists. After that, open Claude Code in the project and work as usual, because the AI reads the core on its own.
+
+Windows (PowerShell):
+```powershell
+.\install.ps1 -Lang en -Target C:\path\to\your\project
+```
+
+macOS and Linux:
+```bash
+./install.sh --lang en --target ~/path/to/your/project
+```
+
+Add `-Tools all` (or `--tools all`) to also create `AGENTS.md` for Codex and the Cursor rule. Add `-DryRun` (or `--dry-run`) to see what would happen without writing anything. Nothing is overwritten without `-Force` (or `--force`), and the scripts use no network and delete nothing. They are short, so read them before running. The PowerShell script was tested on Windows, and the shell script was tested in Git Bash on Windows but not on a real macOS or Linux machine. In a real Claude Code session in a freshly installed folder, the AI read the core on its own.
+
+### By hand
 Copy the folder for your language (`en/`) into the root of your project and rename it `roundtable/`. In every new session, or after a `clear`, send this message.
 
 > Read the file roundtable/CORE.md only once. After that, let's start the task: (describe the task).
@@ -40,6 +56,7 @@ README.md               overview and usage
 README.pt-BR.md         the same in Portuguese
 README.es.md            the same in Spanish
 CONTRIBUTING.md         how to add a translation
+install.ps1, install.sh installers for Windows, macOS and Linux
 LICENSE                 CC BY-NC 4.0
 en/
   CORE.md               rules that apply in every session
