@@ -6,7 +6,7 @@ Un conjunto de archivos markdown para guiar a una IA durante el desarrollo de so
 
 Esta traducción al español ya fue revisada. Las mejoras siguen siendo bienvenidas (consulta `CONTRIBUTING.md`).
 
-La v1 ya salió. Mis primeras mediciones muestran que, en una tarea pequeña, cuesta más, así que consulta Costo medido más abajo. La carpeta `benchmark/` contiene el protocolo y los resultados.
+La v1 ya salió. Mis primeras mediciones muestran que, en una tarea pequeña, cuesta más, aunque un cambio posterior en el núcleo redujo ese costo en dos ejecuciones, así que consulta Costo medido más abajo. La carpeta `benchmark/` contiene el protocolo y los resultados.
 
 ## Origen
 Cada vez que la IA relee el contexto, ese tramo vuelve a cobrarse en tokens. En sesiones largas la cuenta crece sin llamar la atención, como las cuotas de un préstamo. Lo que me ayudó fue escribir instrucciones en orden, con cada orden diciendo qué hacer, dónde y hasta dónde.
@@ -65,7 +65,9 @@ Hice una primera prueba en Claude Code con Sonnet 5.5 en una tarea pequeña, añ
 
 Casi todo el costo extra vino del número de turnos, ya que leer los archivos pesa poco. Con RoundTable la IA probó la página en un servidor local y en un navegador, y cada llamada a una herramienta hace que se lea de nuevo todo el contexto. A cambio, entregó un resultado probado y dijo qué no había comprobado, mientras que las ejecuciones sin él no probaron nada. Todavía no sé si esa verificación evita defectos que compensen el costo, porque en ninguna de las cinco ejecuciones se detectó un error del producto.
 
-Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto de partida. Por eso veo RoundTable como un intercambio de costo por previsibilidad, sin garantía de ahorro. En tareas pequeñas con un modelo potente puede que no compense, y su efecto en proyectos largos con varias sesiones es la hipótesis que aún no he probado. Los números en bruto están en `benchmark/results.csv`. Desde esta prueba, el núcleo pide la comprobación más barata que demuestre el resultado y que no se hagan preguntas cuando nada bloquea el siguiente paso, y esa versión todavía no se ha medido.
+Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto de partida. Por eso veo RoundTable como un intercambio de costo por previsibilidad, sin garantía de ahorro. En tareas pequeñas con un modelo potente puede que no compense, y su efecto en proyectos largos con varias sesiones es la hipótesis que aún no he probado. Los números en bruto están en `benchmark/results.csv`. Desde esta prueba, el núcleo pide la comprobación más barata que demuestre el resultado y que no se hagan preguntas cuando nada bloquea el siguiente paso. Medí dos ejecuciones de esa versión, descritas más abajo.
+
+Con el núcleo modificado ejecuté dos sesiones más. Costaron unos US$ 0,25 y 0,22 estimados, cerca de las ejecuciones sin RoundTable (0,19 y 0,23). La IA leyó el núcleo y un módulo, verificó solo la sintaxis del script y dijo que no había abierto la página. Estas dos ejecuciones tienen reservas. Se iniciaron con la herramienta de sesiones de la aplicación, que añade texto al primer mensaje, una de ellas hizo un commit por su cuenta, y el costo se estima a partir de los tokens y no se leyó de `/usage`. Dos ejecuciones siguen siendo una muestra pequeña.
 
 `benchmark/cost_model.py` es un modelo aproximado de una sesión con caché. Una versión anterior preveía que RoundTable añadiría entre un 3% y un 9%, y subestimó el efecto porque suponía un prefijo de contexto de 15.000 tokens, cuando el mío real rondaba los 86.000. Ahora usa un prefijo mayor y todavía no incluye los turnos extra de la verificación, así que úsalo para tus propios números hipotéticos.
 
