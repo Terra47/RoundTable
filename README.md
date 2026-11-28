@@ -74,7 +74,7 @@ I also ran a multi-session test. The same three tasks (a home page, an About pag
 ## Integration with unslop
 [unslop](https://github.com/heydamir/unslop) is a skill by Damir Sokolovsky that turns AI-looking interfaces into designed ones. It is licensed under CC BY 4.0 and was the inspiration for [`en/modules/ui-polish.md`](en/modules/ui-polish.md), which I wrote independently and which does not copy its text.
 
-The two fit together. RoundTable sets the process and the design anchor, and when the task is visual polish, the module tells the AI to offer unslop if it is installed and to ask you before running it. That is the whole integration. I tested it once in Claude Code, with unslop copied into the project as a skill. The AI read the module, audited a test page built with the usual AI tells, offered unslop and waited for an answer, and after a yes it ran unslop and redesigned the page without installing anything or using image services. It did not offer to record the new design decisions in memory, which the module asks for. This was a single run, started through the app's session tool, with scripted answers instead of a real user, so it does not guarantee that visual problems disappear. For the full treatment of AI-looking interfaces, use unslop itself.
+The two fit together. RoundTable sets the process and the design anchor, and when the task is visual polish, the module tells the AI to offer unslop if it is installed and to ask you before running it. That is the whole integration. I tested it three times in Claude Code, with unslop copied into the project as a skill. In the first test the AI read the module, audited a test page built with the usual AI tells, offered unslop and waited for an answer, and after a yes it ran unslop and redesigned the page without installing anything or using image services. It did not offer to record the new design decisions in memory, which the module asks for. The first test was a single run, started through the app's session tool, with scripted answers instead of a real user. I then tightened the module and repeated the test twice, once through unslop and once through the quick checklist. Both improved the page and neither installed anything. The AI offered the choice neutrally in one run and steered toward unslop in the other, and it only half-way offered to record the decisions in memory in one run and not at all in the other, so those two behaviors are not stable yet. The unslop path cost an estimated US$ 0.56 and gave a richer page, and the checklist path cost US$ 0.38 and gave a sober one. The numbers are in `benchmark/results-unslop.csv`, and none of this guarantees that visual problems disappear. For the full treatment of AI-looking interfaces, use unslop itself.
 
 ## Roadmap
 - [x] Stage 0, discovery
@@ -82,7 +82,7 @@ The two fit together. RoundTable sets the process and the design anchor, and whe
 - [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
 - [x] Stage 3, first benchmark results and adjustments
 - [x] Stage 4, Spanish (reviewed)
-- [x] Stage 5, integration with unslop (tested once, with scripted answers)
+- [x] Stage 5, integration with unslop (tested three times, with scripted answers)
 - [x] Multi-session test (handoff only, one run per condition)
 - [ ] More languages, by contributions
 
