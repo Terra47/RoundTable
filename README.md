@@ -72,6 +72,7 @@ Five runs on a small task with a strong model are only a starting point. For tha
 - [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
 - [x] Stage 3, first benchmark results and adjustments
 - [x] Stage 4, Spanish (initial translation)
+- [ ] Multi-session test of memory and handoff, not run yet
 - [ ] More languages, by contributions
 
 ## License

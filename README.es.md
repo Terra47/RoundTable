@@ -74,6 +74,7 @@ Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto 
 - [x] Etapa 2, v1 con diseño, traspaso, adaptadores por herramienta, protocolo de medición e inglés
 - [x] Etapa 3, primeros resultados de medición y ajustes
 - [x] Etapa 4, español (traducción inicial)
+- [ ] Prueba de varias sesiones (memoria y traspaso), aún no realizada
 - [ ] Más idiomas, mediante contribuciones
 
 ## Licencia
