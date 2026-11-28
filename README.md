@@ -63,9 +63,11 @@ I ran a first test in Claude Code with Sonnet 5.5 on a small task, adding a cont
 
 Almost all of the extra cost came from the number of turns, since reading the files weighs little. With RoundTable the AI tested the page in a local server and in a browser, and every tool call makes the whole context be read again. In return it delivered a tested result and said what it had not checked, while the runs without it tested nothing. I do not know yet whether that verification prevents defects that pay for the cost, because none of the five runs had a product bug detected.
 
-Five runs on a small task with a strong model are only a starting point. For that reason I see RoundTable as a trade of cost for predictability, with no guarantee of savings. On small tasks with a strong model it may not pay off, and its effect on long projects with several sessions is the hypothesis I have not tested yet. The raw numbers are in `benchmark/results.csv`. Since this test, the core asks for the cheapest check that proves the result and stops asking questions when nothing blocks the next step. I measured two runs of that version, described below.
+Five runs on a small task with a strong model are only a starting point. For that reason I see RoundTable as a trade of cost for predictability, with no guarantee of savings. On small tasks with a strong model it may not pay off, and its effect on long projects with several sessions has only a first small test, described below. The raw numbers are in `benchmark/results.csv`. Since this test, the core asks for the cheapest check that proves the result and stops asking questions when nothing blocks the next step. I measured two runs of that version, described below.
 
 With the changed core I ran two more sessions. They cost an estimated US$ 0.25 and 0.22, close to the runs without RoundTable (0.19 and 0.23). The AI read the core and one module, verified only the syntax of the script and said it had not opened the page. These two runs have caveats. They were started through the app's session tool, which adds some text to the first message, one of them made a commit on its own, and the cost is estimated from the token counts and was not read from `/usage`. Two runs are still a small sample. After them I added a line to the core that forbids commits, pushes and publishing unless the user asks, and that version has not been measured.
+
+I also ran a multi-session test. The same three tasks (a home page, an About page and a contact page) were done in three new chats, with the preferences given only in the first one: no shadows, no gradients and square buttons. I did one run without RoundTable and one with it, pasting a handoff summary between the chats. Neither lost the preferences, with 0 violations in the CSS according to a script, and the cost was almost the same, about US$ 0.73 and 0.76 (estimated, and the second includes two handoff summaries). Without RoundTable the AI could read the CSS it had written, and that carried the preferences. With RoundTable the three pages stayed consistent with each other, while without it the contact page came out with a different header and background, and the AI made a git commit on its own in the last chat. Memory was never exercised, because the AI did not propose saving anything, so only the handoff summary was tested. The results are in `benchmark/results-multisession.csv`. One run per condition, started through the app's session tool with scripted answers, is not enough to conclude anything.
 
 `benchmark/cost_model.py` is a rough model of a session with caching. An earlier version of it predicted that RoundTable would add 3% to 9%, and it underestimated the effect because it assumed a context prefix of 15,000 tokens while my real one was around 86,000. It now uses a larger prefix and still does not include the extra turns from verification, so use it for your own what-if numbers.
 
@@ -81,7 +83,7 @@ The two fit together. RoundTable sets the process and the design anchor, and whe
 - [x] Stage 3, first benchmark results and adjustments
 - [x] Stage 4, Spanish (reviewed)
 - [x] Stage 5, integration with unslop (tested once, with scripted answers)
-- [ ] Multi-session test of memory and handoff, not run yet
+- [x] Multi-session test (handoff only, one run per condition)
 - [ ] More languages, by contributions
 
 ## License
