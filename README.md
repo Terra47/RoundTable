@@ -52,22 +52,23 @@ benchmark/              measurement protocol, results and a cost model
 ```
 
 ## Principles
-The savings come from the order of the work and not from asking for short answers. The user decides, and the AI suggests, asks and carries out. The AI can agree when it explains the reason. Memory is only saved with approval, and what is pending stays in view.
+The idea is to gain efficiency from the order of the work, without asking the AI to be brief. The user decides, and the AI suggests, asks and carries out. The AI can agree when it explains the reason. Memory is only saved with approval, and what is pending stays in view.
 
 ## Measured cost
-I ran a first test in Claude Code with Sonnet 5.5 on a small task, adding a contact page to a two-page site, with two runs without RoundTable and two with it. The runs without it cost US$ 0.19 and 0.23. The runs with it cost US$ 0.34 and 0.39, which is about 74% more on average.
+I ran a first test in Claude Code with Sonnet 5.5 on a small task, adding a contact page to a two-page site, with two runs without RoundTable and three with it. The runs without it cost US$ 0.19 and 0.23. The runs with it cost US$ 0.34, 0.36 and 0.39, which is about 73% more on average.
 
-Almost all of the extra cost came from the number of turns and not from reading the files. With RoundTable the AI tested the page in a local server and in a browser, and every tool call makes the whole context be read again. In return it delivered a tested result and said what it had not checked, while the runs without it tested nothing. I do not know yet whether that verification prevents defects that pay for the cost, because none of the four runs had a product bug detected.
+Almost all of the extra cost came from the number of turns, since reading the files weighs little. With RoundTable the AI tested the page in a local server and in a browser, and every tool call makes the whole context be read again. In return it delivered a tested result and said what it had not checked, while the runs without it tested nothing. I do not know yet whether that verification prevents defects that pay for the cost, because none of the five runs had a product bug detected.
 
-Four runs on a small task with a strong model are a starting point and not a conclusion. The raw numbers are in `benchmark/results.csv`. Since this test, the core asks for the cheapest check that proves the result and stops asking questions when nothing blocks the next step, and that version has not been measured yet.
+Five runs on a small task with a strong model are only a starting point. For that reason I see RoundTable as a trade of cost for predictability, with no guarantee of savings. On small tasks with a strong model it may not pay off, and its effect on long projects with several sessions is the hypothesis I have not tested yet. The raw numbers are in `benchmark/results.csv`. Since this test, the core asks for the cheapest check that proves the result and stops asking questions when nothing blocks the next step, and that version has not been measured yet.
 
-`benchmark/cost_model.py` is a rough model of a session with caching. An earlier version of it predicted that RoundTable would add 3% to 9%, and it underestimated the effect because it assumed a context prefix of 15,000 tokens while my real one was around 86,000. It now uses a larger prefix and still does not include the extra turns from verification, so treat it as a tool for your own what-if numbers and not as a forecast.
+`benchmark/cost_model.py` is a rough model of a session with caching. An earlier version of it predicted that RoundTable would add 3% to 9%, and it underestimated the effect because it assumed a context prefix of 15,000 tokens while my real one was around 86,000. It now uses a larger prefix and still does not include the extra turns from verification, so use it for your own what-if numbers.
 
 ## Roadmap
 - [x] Stage 0, discovery
 - [x] Stage 1, v0 with the core and the basic modules
 - [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
-- [ ] Stage 3, benchmark results, more languages and refinements
+- [x] Stage 3, first benchmark results and adjustments
+- [ ] Stage 4, more languages
 
 ## License
 Open content under [CC BY-NC 4.0](LICENSE). You may use, copy and adapt it, as long as you credit Terra47 and do not use it commercially or sell the material or derivatives. The full text in the LICENSE file applies.

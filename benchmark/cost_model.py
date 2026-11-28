@@ -1,6 +1,6 @@
 """Rough cost model for a coding session with prompt caching.
 
-This is an estimate built on assumptions, not a measurement. Change the
+This is an estimate built on assumptions. Change the
 numbers in the ASSUMPTIONS block to match your own sessions and run:
 
     python benchmark/cost_model.py
@@ -12,7 +12,7 @@ as multiples of that base price.
 The first real measurement (benchmark/results.csv) cost far more than an
 earlier version of this model predicted. That version assumed a 15k prefix,
 and the real one was much larger. The model also does not include the extra
-turns that verification adds, so use it for what-if numbers, not as a forecast.
+turns that verification adds, so use it for what-if numbers.
 """
 
 from pathlib import Path
