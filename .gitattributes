@@ -1,0 +1,8 @@
+# Keep line endings as LF on every system, so files copied from a Windows
+# checkout still parse correctly (for example the frontmatter of .mdc files).
+* text=auto
+*.md text eol=lf
+*.mdc text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+LICENSE text eol=lf

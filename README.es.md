@@ -70,7 +70,7 @@ Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto 
 `benchmark/cost_model.py` es un modelo aproximado de una sesión con caché. Una versión anterior preveía que RoundTable añadiría entre un 3% y un 9%, y subestimó el efecto porque suponía un prefijo de contexto de 15.000 tokens, cuando el mío real rondaba los 86.000. Ahora usa un prefijo mayor y todavía no incluye los turnos extra de la verificación, así que úsalo para tus propios números hipotéticos.
 
 ## Integración con unslop
-[unslop](https://github.com/heydamir/unslop) es una skill de Damir Sokolovsky que convierte interfaces con aspecto de generadas por IA en interfaces con diseño de verdad. Usa la licencia CC BY 4.0 y fue la inspiración de `modules/ui-polish.md`, que escribí de forma independiente y que no copia su texto.
+[unslop](https://github.com/heydamir/unslop) es una skill de Damir Sokolovsky que convierte interfaces con aspecto de generadas por IA en interfaces con diseño de verdad. Usa la licencia CC BY 4.0 y fue la inspiración de [`es/modules/ui-polish.md`](es/modules/ui-polish.md), que escribí de forma independiente y que no copia su texto.
 
 Los dos se complementan. RoundTable se ocupa del proceso y del ancla de diseño, y cuando la tarea es pulir una pantalla, el módulo indica a la IA que ofrezca unslop, si está instalado, y que te pregunte antes de ejecutarlo. Esa es toda la integración, y todavía no la he probado en una sesión real, así que no garantiza que los problemas visuales desaparezcan. Para el tratamiento completo de interfaces con aspecto de IA, usa el propio unslop.
 
