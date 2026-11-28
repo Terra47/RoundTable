@@ -22,8 +22,10 @@ The AI opens the files in `roundtable/modules/` only when it needs them, and als
 The `adapters/` folder has a ready-made file for each tool, and all of them do the same thing, which is to tell the AI to read `CORE.md` once.
 
 - `AGENTS.md` goes in the project root and serves Codex and other tools that read it. Since it is loaded in every session, it has only two lines.
-- `claude-code/SKILL.md` goes in `.claude/skills/roundtable/SKILL.md`. Claude Code keeps only the name and description loaded and reads the rest when the skill is used.
+- `CLAUDE.md` goes in the project root and serves Claude Code, which loads it in every session. If you already have a `CLAUDE.md`, add these two lines to it.
 - `cursor/roundtable.mdc` goes in `.cursor/rules/roundtable.mdc`. It is not applied to every conversation, and Cursor loads it when the description matches the task or when you type `@roundtable`.
+
+Only the Claude Code file was tested in a real session, and in that test the AI read `CORE.md` on its own and followed the rules. The `AGENTS.md` and Cursor files follow the same idea but have not been tested. I also tried a Claude Code skill, but it did not show up in my test, so it is not included.
 
 ## Two paths
 Someone who already develops and wants only what is necessary can read `CORE.md` and pick the modules that fit. The AI tends to answer in a more technical and direct way.

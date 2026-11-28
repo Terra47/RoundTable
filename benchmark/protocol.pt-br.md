@@ -8,7 +8,7 @@ Escolha uma tarefa pequena, bem definida e fácil de verificar, por exemplo "adi
 Mantenha iguais em todas as rodadas a ferramenta, o modelo, o repositório base e o texto do pedido inicial. A única diferença entre as duas condições é esta.
 
 - A condição A é sem o RoundTable.
-- A condição B é com o RoundTable, usando a mensagem de leitura única do `CORE.md`.
+- A condição B é com o RoundTable, usando o adaptador `CLAUDE.md` (ou a mensagem de leitura única do `CORE.md`, se a sua ferramenta não tiver adaptador).
 
 ## Execução
 Cada rodada começa em uma sessão nova, no mesmo commit do repositório base. Faça pelo menos três rodadas de cada condição, porque o resultado de uma IA varia de uma execução para outra, e alterne quem vai primeiro para que a ordem não pese no resultado.

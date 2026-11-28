@@ -8,7 +8,7 @@ Choose a small, well defined task that is easy to verify, for example "add a con
 Keep the tool, the model, the base repository and the text of the initial request the same in every run. The only difference between the two conditions is this one.
 
 - Condition A is without RoundTable.
-- Condition B is with RoundTable, using the single-read message for `CORE.md`.
+- Condition B is with RoundTable, using the `CLAUDE.md` adapter (or the single-read message for `CORE.md`, if your tool has no adapter).
 
 ## Running
 Each run starts in a new session, at the same commit of the base repository. Do at least three runs of each condition, because an AI's output varies from one execution to the next, and alternate which one goes first so the order does not skew the result.

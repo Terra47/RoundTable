@@ -22,8 +22,10 @@ A IA abre os arquivos de `roundtable/modules/` somente quando precisar, e també
 A pasta `adapters/` tem um arquivo pronto para cada ferramenta, e todos fazem a mesma coisa, que é mandar a IA ler o `CORE.md` uma vez.
 
 - `AGENTS.md` vai na raiz do projeto e serve ao Codex e a outras ferramentas que o leem. Como é carregado em toda sessão, ele tem só duas linhas.
-- `claude-code/SKILL.md` vai em `.claude/skills/roundtable/SKILL.md`. O Claude Code mantém só o nome e a descrição carregados e lê o resto quando a skill é usada.
+- `CLAUDE.md` vai na raiz do projeto e serve ao Claude Code, que o carrega em toda sessão. Se você já tem um `CLAUDE.md`, acrescente nele essas duas linhas.
 - `cursor/roundtable.mdc` vai em `.cursor/rules/roundtable.mdc`. Ele não é aplicado em toda conversa, e o Cursor o carrega quando a descrição combina com a tarefa ou quando você escreve `@roundtable`.
+
+Só o arquivo do Claude Code foi testado em uma sessão real, e nesse teste a IA leu o `CORE.md` sozinha e seguiu as regras. Os arquivos `AGENTS.md` e do Cursor seguem a mesma ideia, mas não foram testados. Também tentei uma skill do Claude Code, que não apareceu no meu teste, então ela não está incluída.
 
 ## Duas trilhas
 Quem já desenvolve e quer só o necessário pode ler o `CORE.md` e escolher os módulos que servirem. A IA tende a responder de forma mais técnica e direta.
