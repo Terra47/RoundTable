@@ -42,4 +42,6 @@ Se está aprendendo e quer fazer do jeito certo, leia tudo na ordem da lista aba
 - [ ] Etapa 3: publicação e ajustes
 
 ## Licença
-Ainda não definida.
+Conteúdo aberto, sob [CC BY-NC 4.0](LICENSE). Você pode usar, copiar e adaptar, desde que dê crédito a Terra47 e não use para fins comerciais nem venda o material ou derivados. Vale o texto completo no arquivo LICENSE.
+
+Por causa da restrição comercial, isso não se enquadra na definição técnica de open source da OSI. Por isso o README diz "conteúdo aberto".
