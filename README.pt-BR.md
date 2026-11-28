@@ -46,11 +46,16 @@ pt-br/
     handoff.md          resumo para a próxima sessão
     memory.md           memória pequena, gravada com aprovação
     anti-patterns.md    erros comuns de vibecoding
-benchmark/              protocolo para medir a economia e os resultados
+benchmark/              protocolo de medição, resultados e modelo de custo
 ```
 
 ## Princípios
 A economia vem da ordem do trabalho e não de pedir respostas curtas. O usuário decide e a IA sugere, pergunta e executa. A IA pode concordar quando explica o motivo. A memória só é gravada com aprovação, e o que está pendente fica sempre à vista.
+
+## Custo estimado
+Ler estes arquivos também custa tokens, então vale perguntar se o conjunto se paga. O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache que responde a isso. Com as minhas suposições, o RoundTable acrescenta entre 3% e 9% ao custo de uma sessão, conforme o tamanho dela, e empata se evitar cerca de 2,5 releituras de um arquivo de 3.000 tokens, ou o equivalente em erros repetidos. Se a sua IA já se comporta bem, ele pode sair mais caro.
+
+É uma estimativa feita com números que eu escolhi, não uma medição. Ela também supõe que o RoundTable realmente muda o comportamento da IA, e é essa parte que ainda precisa ser testada. Você pode alterar as suposições no início do script e rodá-lo com os seus próprios números.
 
 ## Roteiro
 - [x] Etapa 0, descoberta

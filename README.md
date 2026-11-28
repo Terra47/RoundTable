@@ -46,11 +46,16 @@ en/
     memory.md           small memory, saved with approval
     anti-patterns.md    common vibecoding mistakes
 pt-br/                  the same content in Portuguese
-benchmark/              protocol to measure the savings, and the results
+benchmark/              measurement protocol, results and a cost model
 ```
 
 ## Principles
 The savings come from the order of the work and not from asking for short answers. The user decides, and the AI suggests, asks and carries out. The AI can agree when it explains the reason. Memory is only saved with approval, and what is pending stays in view.
+
+## Estimated cost
+Reading these files costs tokens too, so it is fair to ask whether the whole thing pays for itself. `benchmark/cost_model.py` is a rough model of a session with caching that answers that. With my assumptions, RoundTable adds between 3% and 9% to the cost of a session, depending on its length, and it breaks even if it avoids about 2.5 rereads of a 3,000-token file, or the equivalent in repeated errors. If your AI already behaves well, it can end up costing more.
+
+This is an estimate built on numbers I picked, not a measurement. It also assumes that RoundTable really changes the AI's behavior, which is the part that still needs to be tested. You can change the assumptions at the top of the script and run it with your own numbers.
 
 ## Roadmap
 - [x] Stage 0, discovery
