@@ -79,13 +79,13 @@ Los dos scripts son cortos, así que léelos antes de ejecutarlos. Después abre
 
 ### Opciones
 
-| PowerShell | Shell | Qué hace |
-|---|---|---|
-| `-Lang` | `--lang` | `en`, `pt-br` o `es`. El valor por defecto es `en`. |
-| `-Target` | `--target` | La carpeta del proyecto. Por defecto es la carpeta actual. |
-| `-Tools` | `--tools` | `claude` (por defecto), `agents`, `cursor` o `all`. En el shell, une varios con comas, por ejemplo `claude,agents`. |
-| `-DryRun` | `--dry-run` | Muestra lo que pasaría y no escribe nada. |
-| `-Force` | `--force` | Actualiza una carpeta `roundtable/` y una regla de Cursor que ya existan. |
+| Opción (PowerShell o shell) | Qué hace |
+|---|---|
+| `-Lang` o `--lang` | `en`, `pt-br` o `es`. El valor por defecto es `en`. |
+| `-Target` o `--target` | La carpeta del proyecto. Por defecto es la carpeta actual. |
+| `-Tools` o `--tools` | `claude` (por defecto), `agents`, `cursor` o `all`. En el shell, une varios con comas, por ejemplo `claude,agents`. |
+| `-DryRun` o `--dry-run` | Muestra lo que pasaría y no escribe nada. |
+| `-Force` o `--force` | Actualiza una carpeta `roundtable/` y una regla de Cursor que ya existan. |
 
 Qué hace:
 

@@ -79,13 +79,13 @@ Os dois scripts são curtos, então leia antes de rodar. Depois abra a sua ferra
 
 ### Opções
 
-| PowerShell | Shell | O que faz |
-|---|---|---|
-| `-Lang` | `--lang` | `en`, `pt-br` ou `es`. O padrão é `en`. |
-| `-Target` | `--target` | A pasta do projeto. O padrão é a pasta atual. |
-| `-Tools` | `--tools` | `claude` (o padrão), `agents`, `cursor` ou `all`. No shell, junte vários com vírgula, por exemplo `claude,agents`. |
-| `-DryRun` | `--dry-run` | Mostra o que aconteceria e não grava nada. |
-| `-Force` | `--force` | Atualiza uma pasta `roundtable/` e uma regra do Cursor que já existam. |
+| Opção (PowerShell ou shell) | O que faz |
+|---|---|
+| `-Lang` ou `--lang` | `en`, `pt-br` ou `es`. O padrão é `en`. |
+| `-Target` ou `--target` | A pasta do projeto. O padrão é a pasta atual. |
+| `-Tools` ou `--tools` | `claude` (o padrão), `agents`, `cursor` ou `all`. No shell, junte vários com vírgula, por exemplo `claude,agents`. |
+| `-DryRun` ou `--dry-run` | Mostra o que aconteceria e não grava nada. |
+| `-Force` ou `--force` | Atualiza uma pasta `roundtable/` e uma regra do Cursor que já existam. |
 
 O que ele faz:
 

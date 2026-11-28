@@ -79,13 +79,13 @@ Both scripts are short, so read them before you run them. Then open your AI tool
 
 ### Options
 
-| PowerShell | Shell | What it does |
-|---|---|---|
-| `-Lang` | `--lang` | `en`, `pt-br` or `es`. The default is `en`. |
-| `-Target` | `--target` | The project folder. The default is the current folder. |
-| `-Tools` | `--tools` | `claude` (the default), `agents`, `cursor`, or `all`. In the shell, join several with commas, for example `claude,agents`. |
-| `-DryRun` | `--dry-run` | Shows what would happen and writes nothing. |
-| `-Force` | `--force` | Updates an existing `roundtable/` folder and Cursor rule. |
+| Option (PowerShell or shell) | What it does |
+|---|---|
+| `-Lang` or `--lang` | `en`, `pt-br` or `es`. The default is `en`. |
+| `-Target` or `--target` | The project folder. The default is the current folder. |
+| `-Tools` or `--tools` | `claude` (the default), `agents`, `cursor`, or `all`. In the shell, join several with commas, for example `claude,agents`. |
+| `-DryRun` or `--dry-run` | Shows what would happen and writes nothing. |
+| `-Force` or `--force` | Updates an existing `roundtable/` folder and Cursor rule. |
 
 What it does:
 
