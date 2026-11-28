@@ -2,7 +2,7 @@
 
 Um conjunto de arquivos markdown para quem desenvolve software com IA. O objetivo é gastar menos contexto, repetir menos erro e ouvir menos "você tem toda razão".
 
-Status: v0 em construção (etapa 1 de 3). Ainda não medi o quanto isso economiza, então por enquanto trate como uma aposta, não como promessa.
+Status: v0 em construção (etapa 1 de 3). Ainda não medi o quanto isso economiza.
 
 ## De onde veio
 Toda vez que a IA relê o contexto, alguém paga. É um custo silencioso, parecido com um financiamento: cada parcela parece pequena, mas no fim a conta é alta. O que funcionou para mim foi dar ordem: a IA lê o que precisa uma vez, pergunta antes de agir, grava só o essencial (com a minha aprovação) e diz sempre o que ficou pendente.
