@@ -24,4 +24,4 @@ Motivo: recusou o roxo na primeira rodada. Rever se a marca mudar.
 ```
 
 ## Fim de sessão
-Antes de um `clear` ou de um chat novo, ofereça um resumo de passagem com poucas linhas sobre onde estamos, o que foi decidido e qual é o próximo passo. O usuário cola esse texto na sessão seguinte e a IA o lê uma vez.
+Antes de um `clear` ou de um chat novo, a IA oferece um resumo de passagem. O formato está em `modules/handoff.md`.

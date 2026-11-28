@@ -1,48 +1,64 @@
 # RoundTable
 
-Conjunto de arquivos markdown para orientar uma IA durante o desenvolvimento de software. A proposta é que ela leia o contexto uma única vez, pergunte antes de agir, guarde apenas o que importa e informe sempre o que ficou pendente.
+[Português](README.pt-BR.md)
 
-A v0 está em construção e eu ainda não medi quanto isso economiza.
+A set of markdown files to guide an AI during software development. The idea is that it reads the context only once, asks before acting, keeps only what matters and always says what is still pending.
 
-## Origem
-Cada vez que a IA relê o contexto, aquele trecho volta a ser cobrado em tokens. Em sessões longas a conta cresce sem chamar atenção, como as parcelas de um financiamento. O que me ajudou foi escrever instruções em ordem, com cada ordem dizendo o que fazer, onde e até onde.
+The v1 is out and I have not yet measured how much this saves. The `benchmark/` folder has a protocol for testing it.
 
-Uma IA segue bem o que está escrito com clareza, e o RoundTable reúne esse texto.
+## Origin
+Every time the AI rereads the context, that stretch is billed in tokens again. In long sessions the bill grows without drawing attention, like the installments of a loan. What helped me was writing instructions in order, with each order saying what to do, where and how far.
 
-## Uso
-Copie os arquivos para o seu projeto. Em cada sessão nova, ou depois de um `clear`, envie esta mensagem.
+An AI follows well what is written clearly, and RoundTable gathers that text.
 
-> Leia apenas uma vez o arquivo CORE.md. Depois vamos começar a tarefa: (descreva a tarefa).
+## Usage
+Copy the folder for your language (`en/`) into the root of your project and rename it `roundtable/`. In every new session, or after a `clear`, send this message.
 
-A IA abre os arquivos de `modules/` somente quando precisar, e também uma vez. Evite deixar o arquivo referenciado em toda mensagem, porque isso traz de volta o custo que se quer evitar.
+> Read the file roundtable/CORE.md only once. After that, let's start the task: (describe the task).
 
-## Duas trilhas
-Quem já desenvolve e quer só o necessário pode ler o `CORE.md` e escolher os módulos que servirem. A IA tende a responder de forma mais técnica e direta.
+The AI opens the files in `roundtable/modules/` only when it needs them, and also only once. Avoid leaving the file referenced in every message, because that brings back the cost you are trying to avoid.
 
-Quem está aprendendo e quer construir bons hábitos pode ler tudo, na ordem da lista abaixo, e a IA passa a explicar o motivo de cada passo.
+### So you do not type the message every time
+The `adapters/` folder has a ready-made file for each tool, and all of them do the same thing, which is to tell the AI to read `CORE.md` once.
 
-## Arquivos
+- `AGENTS.md` goes in the project root and serves Codex and other tools that read it. Since it is loaded in every session, it has only two lines.
+- `claude-code/SKILL.md` goes in `.claude/skills/roundtable/SKILL.md`. Claude Code keeps only the name and description loaded and reads the rest when the skill is used.
+- `cursor/roundtable.mdc` goes in `.cursor/rules/roundtable.mdc`. It is not applied to every conversation, and Cursor loads it when the description matches the task or when you type `@roundtable`.
+
+## Two paths
+Someone who already develops and wants only what is necessary can read `CORE.md` and pick the modules that fit. The AI tends to answer in a more technical and direct way.
+
+Someone who is learning and wants to build good habits can read everything, in the order of the list below, and the AI starts explaining the reason for each step.
+
+## Files
 ```
-README.md               visão geral e uso
+README.md               overview and usage
+README.pt-BR.md         the same in Portuguese
 LICENSE                 CC BY-NC 4.0
-CORE.md                 regras que valem em toda sessão
-modules/
-  questions.md          como perguntar e ordenar tarefas
-  council.md            quatro vozes opostas e uma resposta só
-  memory.md             memória pequena, gravada com aprovação
-  anti-patterns.md      erros comuns de vibecoding
+en/
+  CORE.md               rules that apply in every session
+  adapters/             ready-made files for Codex, Claude Code and Cursor
+  modules/
+    questions.md        how to ask and how to order tasks
+    council.md          four opposing voices and a single answer
+    design.md           design anchor, prototypes on demand
+    handoff.md          summary for the next session
+    memory.md           small memory, saved with approval
+    anti-patterns.md    common vibecoding mistakes
+pt-br/                  the same content in Portuguese
+benchmark/              protocol to measure the savings, and the results
 ```
 
-## Princípios
-A economia vem da ordem do trabalho e não de pedir respostas curtas. O usuário decide e a IA sugere, pergunta e executa. A IA pode concordar quando explica o motivo. A memória só é gravada com aprovação, e o que está pendente fica sempre à vista.
+## Principles
+The savings come from the order of the work and not from asking for short answers. The user decides, and the AI suggests, asks and carries out. The AI can agree when it explains the reason. Memory is only saved with approval, and what is pending stays in view.
 
-## Roteiro
-- [x] Etapa 0, descoberta
-- [ ] Etapa 1, v0 com o núcleo e os módulos básicos
-- [ ] Etapa 2, v1 com design, resumo de passagem, adaptadores por ferramenta e medição de custo
-- [ ] Etapa 3, publicação e ajustes
+## Roadmap
+- [x] Stage 0, discovery
+- [x] Stage 1, v0 with the core and the basic modules
+- [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
+- [ ] Stage 3, benchmark results, more languages and refinements
 
-## Licença
-Conteúdo aberto sob a [CC BY-NC 4.0](LICENSE). Você pode usar, copiar e adaptar, desde que dê crédito a Terra47 e não use para fins comerciais nem venda o material ou derivados. Vale o texto completo do arquivo LICENSE.
+## License
+Open content under [CC BY-NC 4.0](LICENSE). You may use, copy and adapt it, as long as you credit Terra47 and do not use it commercially or sell the material or derivatives. The full text in the LICENSE file applies.
 
-Como a licença restringe o uso comercial, ela não cumpre a definição técnica de open source da OSI, e por isso este README fala em conteúdo aberto.
+Because the license restricts commercial use, it does not meet the OSI's technical definition of open source, which is why this README says open content.
