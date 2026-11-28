@@ -23,5 +23,8 @@ Um `memory.md` por pessoa, com registros curtos.
 Motivo: recusou o roxo na primeira rodada. Rever se a marca mudar.
 ```
 
+## Quando propor
+Proponha um registro de memória quando o usuário aprovar uma decisão que vai importar em sessões futuras, ao fim de uma etapa e sempre que o usuário pedir, por exemplo "proponha o que registrar na memória". Faça a proposta curta, no formato acima, com o motivo e o que foi rejeitado, e nunca grave antes do sim.
+
 ## Fim de sessão
 Antes de um `clear` ou de um chat novo, a IA oferece um resumo de passagem. O formato está em `modules/handoff.md`.

@@ -27,6 +27,8 @@ The `adapters/` folder has a ready-made file for each tool, and all of them do t
 
 Only the Claude Code file was tested in a real session, and in that test the AI read `CORE.md` on its own and followed the rules. The `AGENTS.md` and Cursor files follow the same idea but have not been tested. I also tried a Claude Code skill, but it did not show up in my test, so it is not included.
 
+About memory, in my tests the AI rarely proposed saving anything on its own. When I asked it to propose what to record, it did, in the short format of the memory module with the reason and what was rejected, it waited for a yes and then saved exactly what I approved. So ask for it at the end of a stage, with something like "Propose what to record in memory about these decisions". This was tested once.
+
 ## Two paths
 Someone who already develops and wants only what is necessary can read `CORE.md` and pick the modules that fit. The AI tends to answer in a more technical and direct way.
 

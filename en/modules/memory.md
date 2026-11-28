@@ -23,5 +23,8 @@ One `memory.md` per person, with short entries.
 Reason: rejected purple in the first round. Revisit if the brand changes.
 ```
 
+## When to propose
+Propose a memory entry when the user approves a decision that will matter in future sessions, at the end of a stage, and whenever the user asks, for example "propose what to record in memory". Make the proposal short, in the format above, with the reason and what was rejected, and never save before the yes.
+
 ## End of session
 Before a `clear` or a new chat, the AI offers a handoff summary. The format is in `modules/handoff.md`.

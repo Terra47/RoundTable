@@ -27,6 +27,8 @@ A pasta `adapters/` tem um arquivo pronto para cada ferramenta, e todos fazem a 
 
 Só o arquivo do Claude Code foi testado em uma sessão real, e nesse teste a IA leu o `CORE.md` sozinha e seguiu as regras. Os arquivos `AGENTS.md` e do Cursor seguem a mesma ideia, mas não foram testados. Também tentei uma skill do Claude Code, que não apareceu no meu teste, então ela não está incluída.
 
+Sobre a memória, nos meus testes a IA raramente propôs guardar algo por conta própria. Quando eu pedi que ela propusesse o que registrar, ela propôs, no formato curto do módulo de memória, com o motivo e o que foi rejeitado, esperou o sim e depois gravou exatamente o que eu aprovei. Por isso, peça no fim de uma etapa, com algo como "Proponha o que registrar na memória sobre essas decisões". Isso foi testado uma vez.
+
 ## Duas trilhas
 Quem já desenvolve e quer só o necessário pode ler o `CORE.md` e escolher os módulos que servirem. A IA tende a responder de forma mais técnica e direta.
 
