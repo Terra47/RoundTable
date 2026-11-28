@@ -4,7 +4,7 @@
 
 Un conjunto de archivos markdown para guiar a una IA durante el desarrollo de software. La idea es que lea el contexto una sola vez, pregunte antes de actuar, guarde solo lo que importa y diga siempre qué queda pendiente.
 
-Esta es una traducción inicial al español. Las revisiones de hablantes nativos son bienvenidas (consulta `CONTRIBUTING.md`).
+Esta traducción al español ya fue revisada. Las mejoras siguen siendo bienvenidas (consulta `CONTRIBUTING.md`).
 
 La v1 ya salió. Mis primeras mediciones muestran que, en una tarea pequeña, cuesta más, así que consulta Costo medido más abajo. La carpeta `benchmark/` contiene el protocolo y los resultados.
 
@@ -73,7 +73,7 @@ Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto 
 - [x] Etapa 1, v0 con el núcleo y los módulos básicos
 - [x] Etapa 2, v1 con diseño, traspaso, adaptadores por herramienta, protocolo de medición e inglés
 - [x] Etapa 3, primeros resultados de medición y ajustes
-- [x] Etapa 4, español (traducción inicial)
+- [x] Etapa 4, español (revisado)
 - [ ] Prueba de varias sesiones (memoria y traspaso), aún no realizada
 - [ ] Más idiomas, mediante contribuciones
 

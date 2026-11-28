@@ -1,6 +1,6 @@
 # Contributing
 
-The most useful contribution right now is a translation. The reference versions are `en/` and `pt-br/`, and `es/` is an initial translation that native speakers are welcome to review.
+The most useful contribution right now is a translation. The reference versions are `en/` and `pt-br/`, and `es/` is a translation that has already been reviewed.
 
 ## Adding a language
 1. Copy the `en/` folder to a new folder named with the language code, for example `fr/` or `de/`.

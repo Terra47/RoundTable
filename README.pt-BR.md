@@ -71,7 +71,7 @@ O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache. Uma v
 - [x] Etapa 1, v0 com o núcleo e os módulos básicos
 - [x] Etapa 2, v1 com design, resumo de passagem, adaptadores por ferramenta, protocolo de medição e inglês
 - [x] Etapa 3, primeiros resultados da medição e ajustes
-- [x] Etapa 4, espanhol (tradução inicial)
+- [x] Etapa 4, espanhol (revisado)
 - [ ] Teste de várias sessões (memória e traspasso), ainda não realizado
 - [ ] Mais idiomas, por contribuições
 
