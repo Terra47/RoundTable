@@ -26,7 +26,7 @@ Do not help the AI beyond what the initial request and the answers to its questi
 Record everything in `results.csv`, one row per run.
 
 ## Cost until correct
-Check the acceptance criteria yourself by opening the result, instead of trusting what the AI says. If a criterion fails, send a correction request and add up the cost until it passes, because what matters is the cost until the work is correct and not only until the first delivery. An AI that delivers without testing can look cheaper and end up costing more later.
+Check the acceptance criteria yourself by opening the result, instead of trusting what the AI says. If a criterion fails, send a correction request and add up the cost until it passes, because the number that matters is the cost until the work is correct, which can go well beyond the first delivery. An AI that delivers without testing can look cheaper and end up costing more later.
 
 ## Cautions
 RoundTable itself uses tokens when it is read, and that cost counts toward condition B with no discount. A few runs prove nothing, so treat the result as a hint and report how many runs were made. The numbers hold for that model, that tool and that task.

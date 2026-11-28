@@ -26,7 +26,7 @@ Não ajude a IA além do que o pedido inicial e as respostas às perguntas dela 
 Registre tudo em `results.csv`, uma linha por rodada.
 
 ## Custo até ficar correto
-Confira você mesmo os critérios de aceite abrindo o resultado, em vez de confiar no que a IA diz. Se algum critério falhar, mande um pedido de correção e some o custo até ele passar, porque o que importa é o custo até o trabalho ficar correto, e não só até a primeira entrega. Uma IA que entrega sem testar pode parecer mais barata e sair mais cara depois.
+Confira você mesmo os critérios de aceite abrindo o resultado, em vez de confiar no que a IA diz. Se algum critério falhar, mande um pedido de correção e some o custo até ele passar, porque o número que importa é o custo até o trabalho ficar correto, que pode ir bem além da primeira entrega. Uma IA que entrega sem testar pode parecer mais barata e sair mais cara depois.
 
 ## Cuidados
 O próprio RoundTable consome tokens quando é lido, e esse custo entra na conta da condição B sem desconto. Poucas rodadas não provam nada, então trate o resultado como indício e informe quantas rodadas foram feitas. Os números valem para aquele modelo, aquela ferramenta e aquela tarefa.

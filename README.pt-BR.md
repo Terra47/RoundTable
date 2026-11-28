@@ -1,6 +1,6 @@
 # RoundTable
 
-[English](README.md)
+[English](README.md) · [Español](README.es.md)
 
 Conjunto de arquivos markdown para orientar uma IA durante o desenvolvimento de software. A proposta é que ela leia o contexto uma única vez, pergunte antes de agir, guarde apenas o que importa e informe sempre o que ficou pendente.
 
@@ -36,8 +36,11 @@ Quem está aprendendo e quer construir bons hábitos pode ler tudo, na ordem da 
 ```
 README.pt-BR.md         visão geral e uso
 README.md               o mesmo em inglês
+README.es.md            o mesmo em espanhol
+CONTRIBUTING.md         como adicionar uma tradução (em inglês)
 LICENSE                 CC BY-NC 4.0
 en/                     o mesmo conteúdo em inglês
+es/                     o mesmo conteúdo em espanhol
 pt-br/
   CORE.md               regras que valem em toda sessão
   adapters/             arquivos prontos para Codex, Claude Code e Cursor
@@ -68,7 +71,8 @@ O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache. Uma v
 - [x] Etapa 1, v0 com o núcleo e os módulos básicos
 - [x] Etapa 2, v1 com design, resumo de passagem, adaptadores por ferramenta, protocolo de medição e inglês
 - [x] Etapa 3, primeiros resultados da medição e ajustes
-- [ ] Etapa 4, mais idiomas
+- [x] Etapa 4, espanhol (tradução inicial)
+- [ ] Mais idiomas, por contribuições
 
 ## Licença
 Conteúdo aberto sob a [CC BY-NC 4.0](LICENSE). Você pode usar, copiar e adaptar, desde que dê crédito a Terra47 e não use para fins comerciais nem venda o material ou derivados. Vale o texto completo do arquivo LICENSE.

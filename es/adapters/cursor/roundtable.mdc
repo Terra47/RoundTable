@@ -1,0 +1,6 @@
+---
+description: Reglas de trabajo de RoundTable para el desarrollo asistido por IA, con el orden de las tareas, preguntar antes de actuar, memoria con aprobación, el consejo, antipatrones de código y un resumen de pendientes. Úsalas al iniciar una sesión de desarrollo o cuando el usuario pida RoundTable.
+alwaysApply: false
+---
+
+Lee una sola vez el archivo `roundtable/CORE.md` y sigue lo que dice. Los archivos de `roundtable/modules/` se leen una vez, solo cuando `CORE.md` los indique. No releas ninguno durante la sesión, a menos que el contexto se compacte o se borre y el usuario te lo pida.

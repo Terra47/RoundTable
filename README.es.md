@@ -1,0 +1,82 @@
+# RoundTable
+
+[English](README.md) · [Português](README.pt-BR.md)
+
+Un conjunto de archivos markdown para guiar a una IA durante el desarrollo de software. La idea es que lea el contexto una sola vez, pregunte antes de actuar, guarde solo lo que importa y diga siempre qué queda pendiente.
+
+Esta es una traducción inicial al español. Las revisiones de hablantes nativos son bienvenidas (consulta `CONTRIBUTING.md`).
+
+La v1 ya salió. Mis primeras mediciones muestran que, en una tarea pequeña, cuesta más, así que consulta Costo medido más abajo. La carpeta `benchmark/` contiene el protocolo y los resultados.
+
+## Origen
+Cada vez que la IA relee el contexto, ese tramo vuelve a cobrarse en tokens. En sesiones largas la cuenta crece sin llamar la atención, como las cuotas de un préstamo. Lo que me ayudó fue escribir instrucciones en orden, con cada orden diciendo qué hacer, dónde y hasta dónde.
+
+Una IA sigue bien lo que está escrito con claridad, y RoundTable reúne ese texto.
+
+## Uso
+Copia la carpeta de tu idioma (`es/`) en la raíz de tu proyecto y renómbrala `roundtable/`. En cada sesión nueva, o después de un `clear`, envía este mensaje.
+
+> Lee solo una vez el archivo roundtable/CORE.md. Después empecemos la tarea: (describe la tarea).
+
+La IA abre los archivos de `roundtable/modules/` solo cuando los necesita, y también una sola vez. Evita dejar el archivo referenciado en cada mensaje, porque eso trae de vuelta el costo que quieres evitar.
+
+### Para no escribir el mensaje cada vez
+La carpeta `adapters/` tiene un archivo listo para cada herramienta, y todos hacen lo mismo, que es indicarle a la IA que lea `CORE.md` una vez.
+
+- `AGENTS.md` va en la raíz del proyecto y sirve para Codex y otras herramientas que lo leen. Como se carga en cada sesión, tiene solo dos líneas.
+- `CLAUDE.md` va en la raíz del proyecto y sirve para Claude Code, que lo carga en cada sesión. Si ya tienes un `CLAUDE.md`, añade estas dos líneas.
+- `cursor/roundtable.mdc` va en `.cursor/rules/roundtable.mdc`. No se aplica a todas las conversaciones, y Cursor lo carga cuando la descripción coincide con la tarea o cuando escribes `@roundtable`.
+
+Solo el archivo de Claude Code se probó en una sesión real, y en esa prueba la IA leyó `CORE.md` por su cuenta y siguió las reglas. Los archivos de `AGENTS.md` y de Cursor siguen la misma idea, pero no se han probado. También probé una skill de Claude Code, pero no apareció en mi prueba, así que no se incluye.
+
+## Dos caminos
+Quien ya desarrolla y quiere solo lo necesario puede leer `CORE.md` y elegir los módulos que le sirvan. La IA tiende a responder de forma más técnica y directa.
+
+Quien está aprendiendo y quiere crear buenos hábitos puede leerlo todo, en el orden de la lista de abajo, y la IA empieza a explicar el motivo de cada paso.
+
+## Archivos
+```
+README.md               visión general y uso (inglés)
+README.pt-BR.md         lo mismo en portugués
+README.es.md            lo mismo en español
+CONTRIBUTING.md         cómo añadir una traducción
+LICENSE                 CC BY-NC 4.0
+es/
+  CORE.md               reglas que valen en cada sesión
+  adapters/             archivos listos para Codex, Claude Code y Cursor
+  modules/
+    questions.md        cómo preguntar y ordenar tareas
+    council.md          cuatro voces opuestas y una sola respuesta
+    design.md           ancla de diseño, prototipos a demanda
+    handoff.md          resumen para la próxima sesión
+    memory.md           memoria pequeña, guardada con aprobación
+    anti-patterns.md    errores comunes de vibecoding
+en/                     el mismo contenido en inglés
+pt-br/                  el mismo contenido en portugués
+benchmark/              protocolo de medición, resultados y un modelo de costo
+```
+
+## Principios
+La idea es ganar eficiencia con el orden del trabajo, sin pedirle a la IA que sea breve. El usuario decide, y la IA sugiere, pregunta y ejecuta. La IA puede estar de acuerdo cuando explica el motivo. La memoria solo se guarda con aprobación, y lo pendiente se mantiene a la vista.
+
+## Costo medido
+Hice una primera prueba en Claude Code con Sonnet 5.5 en una tarea pequeña, añadir una página de contacto a un sitio de dos páginas, con dos ejecuciones sin RoundTable y tres con él. Las ejecuciones sin él costaron US$ 0,19 y 0,23. Las ejecuciones con él costaron US$ 0,34, 0,36 y 0,39, es decir, cerca de un 73% más en promedio.
+
+Casi todo el costo extra vino del número de turnos, ya que leer los archivos pesa poco. Con RoundTable la IA probó la página en un servidor local y en un navegador, y cada llamada a una herramienta hace que se lea de nuevo todo el contexto. A cambio, entregó un resultado probado y dijo qué no había comprobado, mientras que las ejecuciones sin él no probaron nada. Todavía no sé si esa verificación evita defectos que compensen el costo, porque en ninguna de las cinco ejecuciones se detectó un error del producto.
+
+Cinco ejecuciones en una tarea pequeña con un modelo potente son solo un punto de partida. Por eso veo RoundTable como un intercambio de costo por previsibilidad, sin garantía de ahorro. En tareas pequeñas con un modelo potente puede que no compense, y su efecto en proyectos largos con varias sesiones es la hipótesis que aún no he probado. Los números en bruto están en `benchmark/results.csv`. Desde esta prueba, el núcleo pide la comprobación más barata que demuestre el resultado y que no se hagan preguntas cuando nada bloquea el siguiente paso, y esa versión todavía no se ha medido.
+
+`benchmark/cost_model.py` es un modelo aproximado de una sesión con caché. Una versión anterior preveía que RoundTable añadiría entre un 3% y un 9%, y subestimó el efecto porque suponía un prefijo de contexto de 15.000 tokens, cuando el mío real rondaba los 86.000. Ahora usa un prefijo mayor y todavía no incluye los turnos extra de la verificación, así que úsalo para tus propios números hipotéticos.
+
+## Hoja de ruta
+- [x] Etapa 0, descubrimiento
+- [x] Etapa 1, v0 con el núcleo y los módulos básicos
+- [x] Etapa 2, v1 con diseño, traspaso, adaptadores por herramienta, protocolo de medición e inglés
+- [x] Etapa 3, primeros resultados de medición y ajustes
+- [x] Etapa 4, español (traducción inicial)
+- [ ] Más idiomas, mediante contribuciones
+
+## Licencia
+Contenido abierto bajo [CC BY-NC 4.0](LICENSE). Puedes usarlo, copiarlo y adaptarlo, siempre que des crédito a Terra47 y no lo uses con fines comerciales ni vendas el material o sus derivados. Rige el texto completo del archivo LICENSE.
+
+Como la licencia restringe el uso comercial, no cumple la definición técnica de código abierto de la OSI, y por eso este README habla de contenido abierto.

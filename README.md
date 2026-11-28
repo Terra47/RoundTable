@@ -1,10 +1,10 @@
 # RoundTable
 
-[Português](README.pt-BR.md)
+[Português](README.pt-BR.md) · [Español](README.es.md)
 
 A set of markdown files to guide an AI during software development. The idea is that it reads the context only once, asks before acting, keeps only what matters and always says what is still pending.
 
-The v1 is out. My first measurements show that on a small task it costs more, not less, so see Measured cost below. The `benchmark/` folder has the protocol and the raw results.
+The v1 is out. My first measurements show that on a small task it costs more, so see Measured cost below. The `benchmark/` folder has the protocol and the raw results.
 
 ## Origin
 Every time the AI rereads the context, that stretch is billed in tokens again. In long sessions the bill grows without drawing attention, like the installments of a loan. What helped me was writing instructions in order, with each order saying what to do, where and how far.
@@ -36,6 +36,8 @@ Someone who is learning and wants to build good habits can read everything, in t
 ```
 README.md               overview and usage
 README.pt-BR.md         the same in Portuguese
+README.es.md            the same in Spanish
+CONTRIBUTING.md         how to add a translation
 LICENSE                 CC BY-NC 4.0
 en/
   CORE.md               rules that apply in every session
@@ -48,6 +50,7 @@ en/
     memory.md           small memory, saved with approval
     anti-patterns.md    common vibecoding mistakes
 pt-br/                  the same content in Portuguese
+es/                     the same content in Spanish
 benchmark/              measurement protocol, results and a cost model
 ```
 
@@ -68,7 +71,8 @@ Five runs on a small task with a strong model are only a starting point. For tha
 - [x] Stage 1, v0 with the core and the basic modules
 - [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
 - [x] Stage 3, first benchmark results and adjustments
-- [ ] Stage 4, more languages
+- [x] Stage 4, Spanish (initial translation)
+- [ ] More languages, by contributions
 
 ## License
 Open content under [CC BY-NC 4.0](LICENSE). You may use, copy and adapt it, as long as you credit Terra47 and do not use it commercially or sell the material or derivatives. The full text in the LICENSE file applies.
