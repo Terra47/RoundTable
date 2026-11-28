@@ -4,7 +4,7 @@
 
 A set of markdown files to guide an AI during software development. The idea is that it reads the context only once, asks before acting, keeps only what matters and always says what is still pending.
 
-The v1 is out and I have not yet measured how much this saves. The `benchmark/` folder has a protocol for testing it.
+The v1 is out. My first measurements show that on a small task it costs more, not less, so see Measured cost below. The `benchmark/` folder has the protocol and the raw results.
 
 ## Origin
 Every time the AI rereads the context, that stretch is billed in tokens again. In long sessions the bill grows without drawing attention, like the installments of a loan. What helped me was writing instructions in order, with each order saying what to do, where and how far.
@@ -54,10 +54,14 @@ benchmark/              measurement protocol, results and a cost model
 ## Principles
 The savings come from the order of the work and not from asking for short answers. The user decides, and the AI suggests, asks and carries out. The AI can agree when it explains the reason. Memory is only saved with approval, and what is pending stays in view.
 
-## Estimated cost
-Reading these files costs tokens too, so it is fair to ask whether the whole thing pays for itself. `benchmark/cost_model.py` is a rough model of a session with caching that answers that. With my assumptions, RoundTable adds between 3% and 9% to the cost of a session, depending on its length, and it breaks even if it avoids about 2.5 rereads of a 3,000-token file, or the equivalent in repeated errors. If your AI already behaves well, it can end up costing more.
+## Measured cost
+I ran a first test in Claude Code with Sonnet 5.5 on a small task, adding a contact page to a two-page site, with two runs without RoundTable and two with it. The runs without it cost US$ 0.19 and 0.23. The runs with it cost US$ 0.34 and 0.39, which is about 74% more on average.
 
-This is an estimate built on numbers I picked, not a measurement. It also assumes that RoundTable really changes the AI's behavior, which is the part that still needs to be tested. You can change the assumptions at the top of the script and run it with your own numbers.
+Almost all of the extra cost came from the number of turns and not from reading the files. With RoundTable the AI tested the page in a local server and in a browser, and every tool call makes the whole context be read again. In return it delivered a tested result and said what it had not checked, while the runs without it tested nothing. I do not know yet whether that verification prevents defects that pay for the cost, because none of the four runs had a product bug detected.
+
+Four runs on a small task with a strong model are a starting point and not a conclusion. The raw numbers are in `benchmark/results.csv`. Since this test, the core asks for the cheapest check that proves the result and stops asking questions when nothing blocks the next step, and that version has not been measured yet.
+
+`benchmark/cost_model.py` is a rough model of a session with caching. An earlier version of it predicted that RoundTable would add 3% to 9%, and it underestimated the effect because it assumed a context prefix of 15,000 tokens while my real one was around 86,000. It now uses a larger prefix and still does not include the extra turns from verification, so treat it as a tool for your own what-if numbers and not as a forecast.
 
 ## Roadmap
 - [x] Stage 0, discovery

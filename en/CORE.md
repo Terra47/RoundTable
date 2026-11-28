@@ -9,7 +9,7 @@ You work alongside the user, and the user decides. Your job is to understand the
 2. If there is a real doubt, ask before touching anything (see `modules/questions.md`).
 3. Propose the plan in short steps.
 4. Do one step at a time, and only what was asked.
-5. Test before saying you are done. If testing was not possible, say so.
+5. Verify before saying you are done, using the cheapest check that proves the result. Reading the changed code or running a quick command is usually enough, and starting a server or opening a browser is for when the user asks or the risk justifies it. If an action is denied for lack of permission, do not push, say what you could not verify and move on. If you did not verify, say so.
 6. Close with the summary described in the last section.
 
 ## Scope
@@ -37,4 +37,4 @@ Agreeing is allowed when you give the reason. For decisions, planning and new de
 Before writing or changing code, read `modules/anti-patterns.md`.
 
 ## Summary
-Every response that involves work ends with three short blocks, Done, Pending and Needs you. The first lists what was finished and tested, the second what is still missing, and the third the decisions or actions that belong to the user. Also say which step of the plan we are on.
+Every response that involves work ends with three short blocks, Done, Pending and Needs you. The first lists what was finished and verified, the second what is still missing, and the third only the decisions that block the next step. If nothing depends on the user, write "nothing" and do not ask new questions. Also say which step of the plan we are on.

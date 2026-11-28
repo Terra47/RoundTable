@@ -4,7 +4,7 @@
 
 Conjunto de arquivos markdown para orientar uma IA durante o desenvolvimento de software. A proposta é que ela leia o contexto uma única vez, pergunte antes de agir, guarde apenas o que importa e informe sempre o que ficou pendente.
 
-A v1 já saiu e eu ainda não medi quanto isso economiza. A pasta `benchmark/` traz um protocolo para testar isso.
+A v1 já saiu. As minhas primeiras medições mostram que, em uma tarefa pequena, ele custa mais e não menos, então veja Custo medido mais abaixo. A pasta `benchmark/` traz o protocolo e os resultados.
 
 ## Origem
 Cada vez que a IA relê o contexto, aquele trecho volta a ser cobrado em tokens. Em sessões longas a conta cresce sem chamar atenção, como as parcelas de um financiamento. O que me ajudou foi escrever instruções em ordem, com cada ordem dizendo o que fazer, onde e até onde.
@@ -54,10 +54,14 @@ benchmark/              protocolo de medição, resultados e modelo de custo
 ## Princípios
 A economia vem da ordem do trabalho e não de pedir respostas curtas. O usuário decide e a IA sugere, pergunta e executa. A IA pode concordar quando explica o motivo. A memória só é gravada com aprovação, e o que está pendente fica sempre à vista.
 
-## Custo estimado
-Ler estes arquivos também custa tokens, então vale perguntar se o conjunto se paga. O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache que responde a isso. Com as minhas suposições, o RoundTable acrescenta entre 3% e 9% ao custo de uma sessão, conforme o tamanho dela, e empata se evitar cerca de 2,5 releituras de um arquivo de 3.000 tokens, ou o equivalente em erros repetidos. Se a sua IA já se comporta bem, ele pode sair mais caro.
+## Custo medido
+Fiz um primeiro teste no Claude Code com o Sonnet 5.5, em uma tarefa pequena (adicionar uma página de contato a um site de duas páginas), com duas rodadas sem o RoundTable e duas com ele. As rodadas sem ele custaram US$ 0,19 e 0,23. As com ele custaram US$ 0,34 e 0,39, cerca de 74% a mais na média.
 
-É uma estimativa feita com números que eu escolhi, não uma medição. Ela também supõe que o RoundTable realmente muda o comportamento da IA, e é essa parte que ainda precisa ser testada. Você pode alterar as suposições no início do script e rodá-lo com os seus próprios números.
+Quase todo o custo extra veio do número de turnos e não da leitura dos arquivos. Com o RoundTable a IA testou a página em um servidor local e no navegador, e cada chamada de ferramenta faz o contexto inteiro ser lido de novo. Em troca, ela entregou um resultado testado e avisou o que não tinha conferido, enquanto as rodadas sem ele não testaram nada. Ainda não sei se essa verificação evita defeitos que compensem o custo, porque nenhuma das quatro rodadas teve um erro de produto detectado.
+
+Quatro rodadas em uma tarefa pequena com um modelo forte são um ponto de partida e não uma conclusão. Os números brutos estão em `benchmark/results.csv`. Depois desse teste, o núcleo passou a pedir a checagem mais barata que prove o resultado e a não fazer perguntas quando nada impede o próximo passo, e essa versão ainda não foi medida.
+
+O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache. Uma versão anterior dele previa que o RoundTable acrescentaria de 3% a 9%, e ele subestimou o efeito porque supunha um prefixo de contexto de 15.000 tokens, enquanto o meu real ficou em torno de 86.000. Agora ele usa um prefixo maior e ainda não inclui os turnos extras da verificação, então vale como ferramenta para simular os seus próprios números e não como previsão.
 
 ## Roteiro
 - [x] Etapa 0, descoberta

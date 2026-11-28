@@ -16,7 +16,7 @@ Each run starts in a new session, at the same commit of the base repository. Do 
 Do not help the AI beyond what the initial request and the answers to its questions require. If it asks something, answer the same way in both conditions.
 
 ## What to record in each run
-- Input tokens, output tokens and the total cost, according to the usage panel of the tool or the provider.
+- Input, output, cache read and cache write tokens, and the total cost, according to the usage panel of the tool or the provider (in Claude Code, the `/usage` command).
 - How many messages you had to send until the task was done.
 - How many times the AI repeated a fix after it had already failed.
 - How many out-of-scope changes it made, such as files touched or features nobody asked for.
@@ -24,6 +24,9 @@ Do not help the AI beyond what the initial request and the answers to its questi
 - Whether the task met the criterion defined beforehand.
 
 Record everything in `results.csv`, one row per run.
+
+## Cost until correct
+Check the acceptance criteria yourself by opening the result, instead of trusting what the AI says. If a criterion fails, send a correction request and add up the cost until it passes, because what matters is the cost until the work is correct and not only until the first delivery. An AI that delivers without testing can look cheaper and end up costing more later.
 
 ## Cautions
 RoundTable itself uses tokens when it is read, and that cost counts toward condition B with no discount. A few runs prove nothing, so treat the result as a hint and report how many runs were made. The numbers hold for that model, that tool and that task.

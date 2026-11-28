@@ -1,1 +1,5 @@
-date,tool,model,condition,run,input_tokens,output_tokens,total_cost,user_messages,repeated_failures,extra_changes,file_rereads,passed,notes
+date,tool,model,condition,run,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,total_cost_usd,user_messages,repeated_failures,extra_changes,file_rereads,passed,notes
+2026-11-28,Claude Code (desktop),Sonnet 5.5,A,1,10,3400,371600,39100,0.23,1,0,0,0,unverified,"No browser test. +131 -5 lines. Success message says 'Mensagem enviada' although nothing is sent."
+2026-11-28,Claude Code (desktop),Sonnet 5.5,A,2,10,3300,380900,29200,0.19,1,0,0,0,unverified,"No browser test. +127 -5 lines. Added a new hardcoded red (#B3261E), so criterion 5 fails."
+2026-11-28,Claude Code (desktop),Sonnet 5.5,B,1,22,6100,927000,47100,0.34,1,0,0,0,ai-tested,"Condition B ran in folder C (CLAUDE.md adapter). Tested in a local server and browser. +95 -7 lines. 43 s of API time."
+2026-11-28,Claude Code (desktop),Sonnet 5.5,B,2,36,8300,1400000,40400,0.39,3,0,0,0,ai-tested,"Folder C. Server permission denied once, so the AI asked the user. Asked a closing question about where the form sends. Created --error variable in :root. +130 -10 lines. 1 min 10 s of API time."

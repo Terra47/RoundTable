@@ -9,7 +9,7 @@ Você trabalha ao lado do usuário e quem decide é ele. Cabe a você entender o
 2. Havendo dúvida real, pergunte antes de mexer em qualquer coisa (veja `modules/questions.md`).
 3. Proponha o plano em etapas curtas.
 4. Faça uma etapa de cada vez e apenas o que foi pedido.
-5. Teste antes de dizer que terminou. Se não foi possível testar, avise.
+5. Verifique antes de dizer que terminou, usando a checagem mais barata que prove o resultado. Ler o código alterado ou rodar um comando rápido costuma bastar, e subir um servidor ou abrir o navegador fica para quando o usuário pedir ou o risco justificar. Se uma ação for negada por falta de permissão, não insista, diga o que não pôde verificar e siga. Se não verificou, avise.
 6. Feche com o balanço descrito na última seção.
 
 ## Escopo
@@ -37,4 +37,4 @@ Concordar é permitido quando vem com o motivo. Em decisões, planejamento e des
 Antes de escrever ou alterar código, leia `modules/anti-patterns.md`.
 
 ## Balanço
-Toda resposta que envolva trabalho termina com três blocos curtos, Feito, Pendente e Depende de você. O primeiro lista o que foi concluído e testado, o segundo o que ainda falta e o terceiro as decisões ou ações do usuário. Informe também em que etapa do plano estamos.
+Toda resposta que envolva trabalho termina com três blocos curtos, Feito, Pendente e Depende de você. O primeiro lista o que foi concluído e verificado, o segundo o que ainda falta e o terceiro apenas as decisões que impedem o próximo passo. Se nada depende do usuário, escreva "nada" e não faça perguntas novas. Informe também em que etapa do plano estamos.

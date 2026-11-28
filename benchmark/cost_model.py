@@ -8,6 +8,11 @@ numbers in the ASSUMPTIONS block to match your own sessions and run:
 Costs are in units of the base price of one input token, so the result does
 not depend on a price table. Cache write, cache read and output are expressed
 as multiples of that base price.
+
+The first real measurement (benchmark/results.csv) cost far more than an
+earlier version of this model predicted. That version assumed a 15k prefix,
+and the real one was much larger. The model also does not include the extra
+turns that verification adds, so use it for what-if numbers, not as a forecast.
 """
 
 from pathlib import Path
@@ -17,7 +22,7 @@ CACHE_WRITE = 1.25      # writing a token to the cache
 CACHE_READ = 0.10       # reading a cached token
 OUTPUT = 5.0            # generating a token, relative to an input token
 
-PREFIX = 15000          # system prompt and tool definitions, fixed per session
+PREFIX = 80000          # system prompt, tools and instructions (about 86k in a real session)
 NEW_INPUT = 1400        # new input tokens per turn (user message plus tool results)
 NEW_OUTPUT = 600        # assistant output tokens per turn
 
