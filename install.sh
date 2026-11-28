@@ -68,7 +68,8 @@ add_pointer() { # add_pointer <destination file> <adapter file>
     if grep -q 'roundtable/CORE.md' "$file"; then say "$name already points to RoundTable."; return 0; fi
     if [ "$dry" = 0 ]; then
       body="$(grep -v '^# ' "$adapter" | tr -d '\r' | sed '/./,$!d')"
-      printf '\n\n%s\n' "$body" >> "$file"
+      [ -n "$(tail -c1 "$file")" ] && printf '\n' >> "$file"
+      printf '\n%s\n' "$body" >> "$file"
     fi
     say "$name existed: the RoundTable lines were added at the end."
   else

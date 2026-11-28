@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="570" viewBox="0 0 900 570" role="img" aria-label="El consejo: cuatro voces, una respuesta">
+<rect x="1" y="1" width="898" height="568" rx="20" fill="#F7F5F0" stroke="#D8D2C4" stroke-width="2"/>
+<text x="450" y="58" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="28" font-weight="700" fill="#0F4C5C" text-anchor="middle">El consejo: cuatro voces, una respuesta</text>
+<line x1="450" y1="198" x2="450" y2="240" stroke="#D9B26F" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+<line x1="450" y1="402" x2="450" y2="360" stroke="#D9B26F" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+<line x1="250" y1="300" x2="300" y2="300" stroke="#D9B26F" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+<line x1="650" y1="300" x2="600" y2="300" stroke="#D9B26F" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+<rect x="300" y="240" width="300" height="120" rx="26" fill="#0F4C5C"/>
+<text x="450" y="278" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="23" font-weight="700" fill="#F7F5F0" text-anchor="middle">Una respuesta</text>
+<text x="450" y="306" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#CFE0E3" text-anchor="middle">Recomendación,</text>
+<text x="450" y="327" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#CFE0E3" text-anchor="middle">el argumento que más pesó,</text>
+<text x="450" y="348" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#CFE0E3" text-anchor="middle">lo que tú decides</text>
+<rect x="310.0" y="102.0" width="280" height="96" rx="14" fill="#FFFFFF" stroke="#0F4C5C" stroke-width="2"/>
+<text x="450" y="136" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F4C5C" text-anchor="middle">Crítico</text>
+<text x="450" y="160" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">Señala un caso concreto</text>
+<text x="450" y="181" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">en que la idea falla</text>
+<rect x="650.0" y="252.0" width="230" height="96" rx="14" fill="#FFFFFF" stroke="#0F4C5C" stroke-width="2"/>
+<text x="765" y="286" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F4C5C" text-anchor="middle">Creativo</text>
+<text x="765" y="310" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">Propone una alternativa</text>
+<text x="765" y="331" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">que no mencionaste</text>
+<rect x="310.0" y="402.0" width="280" height="96" rx="14" fill="#FFFFFF" stroke="#0F4C5C" stroke-width="2"/>
+<text x="450" y="436" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F4C5C" text-anchor="middle">Optimista</text>
+<text x="450" y="460" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">Muestra lo que la idea</text>
+<text x="450" y="481" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">hace posible</text>
+<rect x="20.0" y="252.0" width="230" height="96" rx="14" fill="#FFFFFF" stroke="#0F4C5C" stroke-width="2"/>
+<text x="135" y="286" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F4C5C" text-anchor="middle">Pragmático</text>
+<text x="135" y="310" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">Sopesa el costo y el</text>
+<text x="135" y="331" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#3A4A50" text-anchor="middle">camino más simple</text>
+<text x="450" y="548" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#3A4A50" text-anchor="middle">Se usa en decisiones, planificación y diseño nuevo. Se omite en tareas pequeñas.</text>
+</svg>

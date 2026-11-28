@@ -16,7 +16,7 @@ The text should read like something a person wrote, not like a generated answer.
 When a rule in `CORE.md` or in a module changes, the change should reach every language. If you only update one, say so in the pull request, so the others can be updated afterwards.
 
 ## Testing other tools
-Only Claude Code has been tested in a real session. If you use Codex, Cursor or another tool, copy the adapter from `en/adapters/` as described in the README, start a new session and send a small task. Then check three things. Did the AI read `roundtable/CORE.md` on its own? Did it follow the rules, which means asking before acting, flagging placeholders and not adding features nobody asked for? Did it end with the Done, Pending and Needs you summary? Open an issue with the tool, its version and what happened, including when it did not work.
+Only Claude Code has been tested in a real session. If you use Codex, Cursor or another tool, copy the adapter from `en/adapters/` as described in the README, start a new session and send a small task. Then check three things. Did the AI read `roundtable/CORE.md` on its own? Did it follow the rules, which means asking before acting, flagging placeholders and not adding features nobody asked for? Did it end with the Done, Pending and Needs you summary? Open an issue with the "Test report" form, which asks for the tool, its version and what happened, including when it did not work.
 
 ## Reporting results
 If you run the protocol in `benchmark/`, add your rows to `benchmark/results.csv` with the tool, the model and the date, and publish the runs that show no savings too.

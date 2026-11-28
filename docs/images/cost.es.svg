@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Costo estimado de una tarea pequeña, en US$">
+<rect x="1" y="1" width="898" height="518" rx="20" fill="#F7F5F0" stroke="#D8D2C4" stroke-width="2"/>
+<text x="450" y="54" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F4C5C" text-anchor="middle">Costo estimado de una tarea pequeña, en US$</text>
+<text x="450" y="86" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#3A4A50" text-anchor="middle">Cada punto es una ejecución. La barra es el promedio.</text>
+<line x1="50" y1="366" x2="850" y2="366" stroke="#D8D2C4" stroke-width="2"/>
+<rect x="100" y="261.0" width="130" height="105.0" rx="8" fill="#9AA7AB"/>
+<text x="165" y="225.0" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="23" font-weight="700" fill="#1B2A2F" text-anchor="middle">US$ 0,21</text>
+<circle cx="148.0" cy="271.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<circle cx="182.0" cy="251.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<text x="165" y="398" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B2A2F" text-anchor="middle">Sin RoundTable</text>
+<text x="165" y="428" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#3A4A50" text-anchor="middle">2 ejecuciones: 0,19 a 0,23</text>
+<rect x="385" y="184.3" width="130" height="181.7" rx="8" fill="#4F8794"/>
+<text x="450" y="145.0" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="23" font-weight="700" fill="#1B2A2F" text-anchor="middle">US$ 0,36</text>
+<circle cx="416.0" cy="196.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<circle cx="450.0" cy="186.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<circle cx="484.0" cy="171.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<text x="450" y="398" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B2A2F" text-anchor="middle">Primer núcleo</text>
+<text x="450" y="428" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#3A4A50" text-anchor="middle">3 ejecuciones: 0,34 a 0,39</text>
+<rect x="670" y="248.5" width="130" height="117.5" rx="8" fill="#0F4C5C"/>
+<text x="735" y="215.0" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="23" font-weight="700" fill="#1B2A2F" text-anchor="middle">US$ 0,24</text>
+<circle cx="718.0" cy="256.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<circle cx="752.0" cy="241.0" r="8" fill="#FFFFFF" stroke="#1B2A2F" stroke-width="2.5"/>
+<text x="735" y="398" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B2A2F" text-anchor="middle">Núcleo con la</text>
+<text x="735" y="420" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B2A2F" text-anchor="middle">comprobación barata</text>
+<text x="735" y="450" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15" font-weight="400" fill="#3A4A50" text-anchor="middle">2 ejecuciones: 0,22 a 0,25</text>
+<text x="450" y="478" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#3A4A50" text-anchor="middle">Claude Code, Sonnet 5.5, una página de contacto en un sitio de dos páginas.</text>
+<text x="450" y="498" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#3A4A50" text-anchor="middle">Pocas ejecuciones: léelo como un indicio.</text>
+</svg>
