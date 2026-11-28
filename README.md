@@ -72,7 +72,7 @@ With the changed core I ran two more sessions. They cost an estimated US$ 0.25 a
 ## Integration with unslop
 [unslop](https://github.com/heydamir/unslop) is a skill by Damir Sokolovsky that turns AI-looking interfaces into designed ones. It is licensed under CC BY 4.0 and was the inspiration for [`en/modules/ui-polish.md`](en/modules/ui-polish.md), which I wrote independently and which does not copy its text.
 
-The two fit together. RoundTable sets the process and the design anchor, and when the task is visual polish, the module tells the AI to offer unslop if it is installed and to ask you before running it. That is the whole integration, and I have not tested it in a real session yet, so it does not guarantee that visual problems disappear. For the full treatment of AI-looking interfaces, use unslop itself.
+The two fit together. RoundTable sets the process and the design anchor, and when the task is visual polish, the module tells the AI to offer unslop if it is installed and to ask you before running it. That is the whole integration. I tested it once in Claude Code, with unslop copied into the project as a skill. The AI read the module, audited a test page built with the usual AI tells, offered unslop and waited for an answer, and after a yes it ran unslop and redesigned the page without installing anything or using image services. It did not offer to record the new design decisions in memory, which the module asks for. This was a single run, started through the app's session tool, with scripted answers instead of a real user, so it does not guarantee that visual problems disappear. For the full treatment of AI-looking interfaces, use unslop itself.
 
 ## Roadmap
 - [x] Stage 0, discovery
@@ -80,7 +80,7 @@ The two fit together. RoundTable sets the process and the design anchor, and whe
 - [x] Stage 2, v1 with design, handoff, tool adapters, a measurement protocol and English
 - [x] Stage 3, first benchmark results and adjustments
 - [x] Stage 4, Spanish (reviewed)
-- [x] Stage 5, integration with unslop (not tested in a real session)
+- [x] Stage 5, integration with unslop (tested once, with scripted answers)
 - [ ] Multi-session test of memory and handoff, not run yet
 - [ ] More languages, by contributions
 

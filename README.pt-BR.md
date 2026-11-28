@@ -72,7 +72,7 @@ O `benchmark/cost_model.py` é um modelo simples de uma sessão com cache. Uma v
 ## Integração com o unslop
 O [unslop](https://github.com/heydamir/unslop) é uma skill de Damir Sokolovsky que transforma interfaces com cara de geradas por IA em interfaces com design de verdade. Ele usa a licença CC BY 4.0 e foi a inspiração para o [`pt-br/modules/ui-polish.md`](pt-br/modules/ui-polish.md), que eu escrevi de forma independente e que não copia o texto dele.
 
-Os dois se completam. O RoundTable cuida do processo e da âncora de design, e quando a tarefa é polir uma tela, o módulo manda a IA oferecer o unslop, se ele estiver instalado, e perguntar a você antes de rodá-lo. Essa é toda a integração, e eu ainda não a testei em uma sessão real, então ela não garante que os problemas visuais desapareçam. Para o tratamento completo de interfaces com cara de IA, use o próprio unslop.
+Os dois se completam. O RoundTable cuida do processo e da âncora de design, e quando a tarefa é polir uma tela, o módulo manda a IA oferecer o unslop, se ele estiver instalado, e perguntar a você antes de rodá-lo. Essa é toda a integração. Eu a testei uma vez no Claude Code, com o unslop copiado para o projeto como skill. A IA leu o módulo, auditou uma página de teste montada com os vícios habituais de interface gerada por IA, ofereceu o unslop e esperou uma resposta, e depois do sim rodou o unslop e redesenhou a página sem instalar nada nem usar serviços de imagem. Ela não ofereceu registrar as novas decisões de design na memória, o que o módulo pede. Foi uma única rodada, iniciada pela ferramenta de sessões do app, com respostas roteirizadas em vez de um usuário real, então ela não garante que os problemas visuais desapareçam. Para o tratamento completo de interfaces com cara de IA, use o próprio unslop.
 
 ## Roteiro
 - [x] Etapa 0, descoberta
@@ -80,7 +80,7 @@ Os dois se completam. O RoundTable cuida do processo e da âncora de design, e q
 - [x] Etapa 2, v1 com design, resumo de passagem, adaptadores por ferramenta, protocolo de medição e inglês
 - [x] Etapa 3, primeiros resultados da medição e ajustes
 - [x] Etapa 4, espanhol (revisado)
-- [x] Etapa 5, integração com o unslop (não testada em sessão real)
+- [x] Etapa 5, integração com o unslop (testada uma vez, com respostas roteirizadas)
 - [ ] Teste de várias sessões (memória e traspasso), ainda não realizado
 - [ ] Mais idiomas, por contribuições
 

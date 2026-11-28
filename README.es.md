@@ -74,7 +74,7 @@ Con el núcleo modificado ejecuté dos sesiones más. Costaron unos US$ 0,25 y 0
 ## Integración con unslop
 [unslop](https://github.com/heydamir/unslop) es una skill de Damir Sokolovsky que convierte interfaces con aspecto de generadas por IA en interfaces con diseño de verdad. Usa la licencia CC BY 4.0 y fue la inspiración de [`es/modules/ui-polish.md`](es/modules/ui-polish.md), que escribí de forma independiente y que no copia su texto.
 
-Los dos se complementan. RoundTable se ocupa del proceso y del ancla de diseño, y cuando la tarea es pulir una pantalla, el módulo indica a la IA que ofrezca unslop, si está instalado, y que te pregunte antes de ejecutarlo. Esa es toda la integración, y todavía no la he probado en una sesión real, así que no garantiza que los problemas visuales desaparezcan. Para el tratamiento completo de interfaces con aspecto de IA, usa el propio unslop.
+Los dos se complementan. RoundTable se ocupa del proceso y del ancla de diseño, y cuando la tarea es pulir una pantalla, el módulo indica a la IA que ofrezca unslop, si está instalado, y que te pregunte antes de ejecutarlo. Esa es toda la integración. La probé una vez en Claude Code, con unslop copiado al proyecto como skill. La IA leyó el módulo, auditó una página de prueba construida con los vicios habituales de interfaz generada por IA, ofreció unslop y esperó una respuesta, y tras el sí ejecutó unslop y rediseñó la página sin instalar nada ni usar servicios de imagen. No ofreció registrar en la memoria las nuevas decisiones de diseño, que es lo que pide el módulo. Fue una sola ejecución, iniciada con la herramienta de sesiones de la aplicación, con respuestas guionizadas en lugar de un usuario real, así que no garantiza que los problemas visuales desaparezcan. Para el tratamiento completo de interfaces con aspecto de IA, usa el propio unslop.
 
 ## Hoja de ruta
 - [x] Etapa 0, descubrimiento
@@ -82,7 +82,7 @@ Los dos se complementan. RoundTable se ocupa del proceso y del ancla de diseño,
 - [x] Etapa 2, v1 con diseño, traspaso, adaptadores por herramienta, protocolo de medición e inglés
 - [x] Etapa 3, primeros resultados de medición y ajustes
 - [x] Etapa 4, español (revisado)
-- [x] Etapa 5, integración con unslop (no probada en una sesión real)
+- [x] Etapa 5, integración con unslop (probada una vez, con respuestas guionizadas)
 - [ ] Prueba de varias sesiones (memoria y traspaso), aún no realizada
 - [ ] Más idiomas, mediante contribuciones
 
